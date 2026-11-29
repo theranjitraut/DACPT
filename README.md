@@ -1,6 +1,4 @@
-# Domain Adaptation of Small Language Models for Nepali Legal Text
-
-**Continual Pre-Training (CPT) and Supervised Fine-Tuning (SFT) on a Nepali Legal Corpus**
+# Domain Adaptation of Small Language Models through Continual Pre-Training and Supervised Fine-Tuning on Nepali Legal Corpus
 A comparative study of five open-weight multilingual LLMs (3B–6B parameters), adapted to Nepali legal text with 4-bit QLoRA on a single 12 GB GPU.
 
 ## Table of Contents
