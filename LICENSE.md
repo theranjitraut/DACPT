@@ -1,6 +1,6 @@
 Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
 
-Copyright (c) 2026 [Ranjit Raut]
+Copyright (c) 2026 Ranjit Raut
 
 This work (including datasets, model weights, and accompanying documentation)
 is licensed under the Creative Commons Attribution-NonCommercial 4.0
