@@ -233,17 +233,6 @@ Fertility is measured on the CPT evaluation text and the other columns on the fu
 - `bitsandbytes`
 - `sacrebleu`, `rouge-score`, `nltk`, `bert-score`
 
-## Limitations
-
-- **No ablation.** Every model receives CPT and then SFT. Without SFT-only baselines, SFT results cannot be attributed to CPT.
-- **No retrieval baseline.** The study cannot say whether retrieval-augmented generation would outperform parameter updates.
-- **Capacity-limited adaptation.** All runs use rank-16 QLoRA with 0.05%–0.89% trainable parameters. CPT results are not an upper bound.
-- **Gemma configuration differs.** Its weak results are not a general claim about Gemma models.
-- **Knowledge acquisition not isolated.** The study does not establish how much new legal knowledge the adapters internalize.
-- **Synthetic QA data.** Pairs were LLM-generated and reviewed by non-lawyers, so errors may remain.
-- **Small probes.** The keyword and hand-curated QA probes contain only 3 and 4 items.
-- **No expert assessment.** Legal domain experts have not evaluated correctness.
-
 ## Future Work
 
 - SFT-only baselines using the same recipe
@@ -268,15 +257,3 @@ The training data consist of publicly available legal texts (constitutions, stat
 | SFT QA dataset | Available in this repository |
 | Code | Available in this repository |
 | Model checkpoints | Intended for release alongside the code |
-
-## References
-
-Selected works. See the paper for the full list.
-
-- Biderman et al. (2024). *LoRA learns less and forgets less.* TMLR. [arXiv:2405.09673](https://arxiv.org/abs/2405.09673)
-- Chalkidis et al. (2020). *LEGAL-BERT: The muppets straight out of law school.* Findings of EMNLP.
-- Dettmers et al. (2023). *QLoRA: Efficient finetuning of quantized LLMs.* NeurIPS.
-- Duwal et al. (2024). *Domain-adaptative continual learning for low-resource tasks: Evaluation on Nepali.* [arXiv:2412.13860](https://arxiv.org/abs/2412.13860)
-- Gururangan et al. (2020). *Don't stop pretraining: Adapt language models to domains and tasks.* ACL.
-- Hu et al. (2022). *LoRA: Low-rank adaptation of large language models.* ICLR.
-- Timilsina et al. (2022). *NepBERTa: Nepali language model trained in a large corpus.* AACL-IJCNLP.
